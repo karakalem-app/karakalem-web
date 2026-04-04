@@ -6,6 +6,8 @@
 
 **Saf düşünce, sıfır gürültü. Merkeziyetsiz, sunucusuz ve monokrom sosyal ağ.**
 
+Marka, vizyon ve manifesto için organizasyon sayfası: **[github.com/karakalem-app](https://github.com/karakalem-app)**.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-000000?style=flat-square)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-666666?style=flat-square)](https://github.com/karakalem-app/karakalem-web/pulls)
 [![React](https://img.shields.io/badge/React-19-000000?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
