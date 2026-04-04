@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+/* Mobil öncelikli, monokrom taban: sadece nötr yüzeyler */
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  @apply bg-white text-black antialiased;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+@layer base {
+  :where(a, button, input, textarea, select):focus-visible {
+    @apply outline-2 outline-offset-2 outline-black;
+  }
+}
